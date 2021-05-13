@@ -11,6 +11,7 @@ _Gesture controlled bot is gaining momentum in industrial applications. AK is in
 * Hand gesture controlled robot can be used by physically challenged in wheelchairs.
 * Hand gesture controlled industrial grade robotic arms can be developed.
 
+![bot](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdeveloperblog.myo.com%2Fraw-uncut-drops-today%2F&psig=AOvVaw3Nd2m2_E6RoUlWsW5nP4Nf&ust=1620974994772000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJCSnMqIxvACFQAAAAAdAAAAABAV)
 
 References 
  
