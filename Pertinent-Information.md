@@ -12,8 +12,10 @@ _Gesture controlled bot is gaining momentum in industrial applications. AK is in
 * Hand gesture controlled industrial grade robotic arms can be developed.
 
 
-References : 
+References 
+ 
 https://www.electronicshub.org/hand-gesture-controlled-robot/
 
+https://www.youtube.com/watch?v=jOEcsNmTk7g
 
-
+* The startup Thalmic Labs' Myo armband detects a wearer's movements and translates them into computer controls. After slipping the Myo armband on your forearm, its sensors begin reading electrical activity in your muscles.
