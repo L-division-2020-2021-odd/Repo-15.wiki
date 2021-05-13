@@ -2,7 +2,7 @@
 ## Need statement
 _Gesture controlled bot is gaining momentum in industrial applications. AK is in the process of setting up a science museum to showcase this new trend and demonstrate its possibility._
 ## Introduction
-* A Robot is an electro-mechanical system that is operated by a computer program.
+* A Robot is an electro-mechanical system that is operated by a computer program
 * Robots can be autonomous or semi-autonomous. An autonomous robot is not controlled by human and acts on its own decision by sensing its environment.
 * Majority of the industrial robots are autonomous as they are required to operate at high speed and with great accuracy. But some applications require semi-autonomous or human controlled robots.
 * Instead of using a remote control with buttons or a joystick, the gestures of the hand are used to control the motion of the robot.
@@ -19,3 +19,6 @@ https://www.electronicshub.org/hand-gesture-controlled-robot/
 https://www.youtube.com/watch?v=jOEcsNmTk7g
 
 * The startup Thalmic Labs' Myo armband detects a wearer's movements and translates them into computer controls. After slipping the Myo armband on your forearm, its sensors begin reading electrical activity in your muscles.
+
+https://youtu.be/Yyrf-Ez6xF8.
+
