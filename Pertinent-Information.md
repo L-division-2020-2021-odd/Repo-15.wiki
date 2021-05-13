@@ -16,9 +16,12 @@ References
  
 https://www.electronicshub.org/hand-gesture-controlled-robot/
 
+* Hand gesture controlled robot.
+ 
 https://www.youtube.com/watch?v=jOEcsNmTk7g
 
 * The startup Thalmic Labs' Myo armband detects a wearer's movements and translates them into computer controls. After slipping the Myo armband on your forearm, its sensors begin reading electrical activity in your muscles.
+![](https://s3.amazonaws.com/wordpressprod/blog/wp-content/uploads/2014/12/raw_uncut.jpg)
 
 https://youtu.be/Yyrf-Ez6xF8.
 
