@@ -23,4 +23,6 @@
 |14| Converting signal |
 |15| Initiate movement |
 |16| Electrical to mechanical movement |
- 
+
+
+## Function tree
