@@ -23,3 +23,22 @@
 ## Function tree
 
 ![](https://i.postimg.cc/253KS918/Screenshot-91.png)
+
+## Establishing Means-
+## Morphological chart
+
+![](https://i.postimg.cc/Qx550vB4/IMG-20210603-WA0019.jpg)
+
+## Concept Generation
+
+## Concept 1
+![](https://i.postimg.cc/CK40sCpr/20210603-131753.jpg)
+
+## Concept 2
+![](https://i.postimg.cc/1t6pdzMd/20210603-130821.jpg)
+
+## Concept 3
+![](https://i.postimg.cc/kG8hwf30/20210603-125602.jpg)
+
+## Concept 4
+![](https://i.postimg.cc/htpM8h3b/20210603-131151.jpg)
