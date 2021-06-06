@@ -9,7 +9,7 @@
 |5|What is the time limit for the project? |The time limit for the project is Less than 14 weeks.| constraint |
 |6|How much should be the weight of the robot?|It should be easy to carry and transportable.| constraint |
 |7|What kind of bot it should be?|It should be semi-automatic bot.| Objective |
-|8|What kind of material should be used?|Material used to build must be non-toxic and light weight.| Objective |
+|8|How should bot be maintained?|Maintained by using non-toxic and light weight materials.| Objective |
 |9|What other feature are expected? |It should have indicator to indicate low battery.| Function |
 |10|Should the bot be fixed or portable?|The bot should be portable.| Objective |
 
