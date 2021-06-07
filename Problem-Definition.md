@@ -23,6 +23,7 @@
 |4|The bot should be portable.|
 |5|The bot should be easy to use|
 
+### Design a semi-automatic gesture control bot which should contain  Microprocessor/Microcontroller, sensor etc., as standard parts and maintained by using non-toxic and light weight materials. Bot should be portable And easy to use. 
 
 ## Problem definition version 2
 |sl.no.|Constraint|
@@ -32,12 +33,16 @@
 |3|It should work minimum of two hours.|
 |4|The time limit for the project is Less than 14 weeks.|
 |5|It should be easy to carry and transportable.|
-|6|The bot should be portable.|
+
+
+###Designing a bot which have a size  as small as possible. It should be easy to carry and transportable. The robot should work continuously for minimum of two hours and the cost to build the project should not exceed 4500₹. The project should be completed within 14 weeks. 
 
 ## Problem definition version 3
 |sl. no.|Function|
 |-------|--------|
 |1|It should have indicator to indicate low battery.|
+
+### The gesture controlled bot should have an indication to show low battery. 
 
 # Problem Definition
 Designing a **semi-automatic** gesture-controlled robot, which is maintained of **non-toxic and light weight material.** The robot should be easily **portable and its size should be as small as possible**. It should contain the standard parts like **microprocessor or microcontroller sensor** etc., and the robot should be **easy to carry and transportable.** The robot should **work continuously** for **minimum of two hours** and the cost to build the project should not exceed **4500₹.** The project should be **completed within 14 weeks**. The robot should have an **indicator to indicate the low battery, and it should have less maintenance**.
