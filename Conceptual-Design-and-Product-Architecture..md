@@ -32,7 +32,7 @@
 ## Concept Generation
 
 ## Concept 1
-![](https://i.postimg.cc/CK40sCpr/20210603-131753.jpg)
+![](https://i.postimg.cc/y8wZMb2Z/IMG-20210607-WA0021.jpg)
 
 ## Concept 2
 ![](https://i.postimg.cc/Cxytdj5v/IMG-0921.jpg)
