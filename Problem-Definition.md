@@ -35,7 +35,7 @@
 |5|It should be easy to carry and transportable.|
 
 
-###Designing a bot which have a size  as small as possible. It should be easy to carry and transportable. The robot should work continuously for minimum of two hours and the cost to build the project should not exceed 4500₹. The project should be completed within 14 weeks. 
+### Designing a bot which have a size  as small as possible. It should be easy to carry and transportable. The robot should work continuously for minimum of two hours and the cost to build the project should not exceed 4500₹. The project should be completed within 14 weeks. 
 
 ## Problem definition version 3
 |sl. no.|Function|
@@ -45,4 +45,4 @@
 ### The gesture controlled bot should have an indication to show low battery. 
 
 # Problem Definition
-Designing a **semi-automatic** gesture-controlled robot, which is maintained of **non-toxic and light weight material.** The robot should be easily **portable and its size should be as small as possible**. It should contain the standard parts like **microprocessor or microcontroller sensor** etc., and the robot should be **easy to carry and transportable.** The robot should **work continuously** for **minimum of two hours** and the cost to build the project should not exceed **4500₹.** The project should be **completed within 14 weeks**. The robot should have an **indicator to indicate the low battery, and it should have less maintenance**.
+Designing a **semi-automatic** gesture-controlled robot, which is maintained of **non-toxic and light weight material, and it should have less maintenance.** The robot should be easily **portable and its size should be as small as possible and it should be easy to use**. It should contain the standard parts like **microprocessor or microcontroller sensor** etc., and the robot should be **easy to carry and transportable.** The robot should **work continuously** for **minimum of two hours** and the cost to build the project should not exceed **4500₹.** The project should be **completed within 14 weeks**. The robot should have an **indicator to indicate the low battery**.
