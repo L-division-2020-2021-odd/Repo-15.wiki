@@ -48,7 +48,7 @@
 
 ## Selected concept 
 
-![](https://i.postimg.cc/zXC2pNWJ/cbb8e3d5-1189-4a99-9862-867fb21fe43e.jpg)
+![](https://i.postimg.cc/xC6Fv3bL/a58ab85c-1b70-4f23-a3c4-f15a55c90cdc.jpg)
 
 
 				
