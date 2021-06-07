@@ -35,7 +35,7 @@
 ![](https://i.postimg.cc/CK40sCpr/20210603-131753.jpg)
 
 ## Concept 2
-![](https://i.postimg.cc/1t6pdzMd/20210603-130821.jpg)
+![](https://i.postimg.cc/pXgN8wGJ/IMG-0921.jpg)
 
 ## Concept 3
 ![](https://i.postimg.cc/kG8hwf30/20210603-125602.jpg)
