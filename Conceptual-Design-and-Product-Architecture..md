@@ -29,6 +29,15 @@
 
 ![](https://i.postimg.cc/Qx550vB4/IMG-20210603-WA0019.jpg)
 
+## Function clusturing
+
+![](https://i.postimg.cc/8CVftnFP/Screenshot-27.png)
+
+## Sub Systems identified
+* Movement Unit.
+* Sense Gesture Unit.
+* Indication Unit.
+
 ## Concept Generation
 
 ## Concept 1
