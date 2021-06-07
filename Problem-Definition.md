@@ -44,5 +44,5 @@
 
 ### The gesture controlled bot should have an indication to show low battery. 
 
-# Problem Definition
+##  Problem Definition
 Designing a **semi-automatic** gesture-controlled robot, which is maintained of **non-toxic and light weight material, and it should have less maintenance.** The robot should be easily **portable and its size should be as small as possible and it should be easy to use**. It should contain the standard parts like **microprocessor or microcontroller sensor** etc., and the robot should be **easy to carry and transportable.** The robot should **work continuously** for **minimum of two hours** and the cost to build the project should not exceed **4500₹.** The project should be **completed within 14 weeks**. The robot should have an **indicator to indicate the low battery**.
